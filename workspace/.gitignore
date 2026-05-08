@@ -1,0 +1,3 @@
+# when using git these files cannot be linked
+**/zephyr/misc/generated/syscalls_links/**
+**/modules/hal_nxp/CMakeFiles/**

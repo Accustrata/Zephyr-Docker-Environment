@@ -1,0 +1,17 @@
+{
+  "name": "Zephyr Dev Environment",
+  "dockerComposeFile": "../compose.yaml",
+  "service": "zephyrdev",
+  "workspaceFolder": "/workspace",
+  "remoteUser": "root",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "ms-vscode.cmake-tools",
+        "ms-vscode.cpp-devtools",
+        "nordic-semiconductor.nrf-devicetree"
+      ]
+    }
+  }
+}

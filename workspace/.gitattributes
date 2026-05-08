@@ -1,0 +1,8 @@
+#text config for translating between the linux env and windows
+* text eol= crlf
+
+*.gitattributes text eol=lf
+*.obj binary
+*.pickle binary
+**/build/** text eol=lf
+*.json text eol=crlf
